@@ -1,0 +1,13 @@
+{
+  "itemGroup.accelerator": "Example Mod Tab",
+  "block.accelerator.example_block": "Example Block",
+  "item.accelerator.example_item": "Example Item",
+
+  "accelerator.configuration.title": "accelerator Configs",
+  "accelerator.configuration.section.accelerator.common.toml": "accelerator Configs",
+  "accelerator.configuration.section.accelerator.common.toml.title": "accelerator Configs",
+  "accelerator.configuration.items": "Item List",
+  "accelerator.configuration.logDirtBlock": "Log Dirt Block",
+  "accelerator.configuration.magicNumberIntroduction": "Magic Number Text",
+  "accelerator.configuration.magicNumber": "Magic Number"
+}
